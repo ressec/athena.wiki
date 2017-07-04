@@ -57,3 +57,42 @@ This mechanism supposes that for each message your protocol is going to support,
 	}
 
 ```
+
+```java
+	public final static class UserRegistered implements IMessageProtocol
+	{
+		/**
+		 * Default serialization identifier.
+		 */
+		private static final long serialVersionUID = 1L;
+
+		/**
+		 * User name.
+		 */
+		private final String user;
+
+		/**
+		 * Creates a new message.
+		 * <hr>
+		 * @param user User name.
+		 */
+		public UserRegistered(String user)
+		{
+			this.user = user;
+		}
+
+		/**
+		 * Returns the user name.
+		 * <hr>
+		 * @return User name.
+		 */
+		public final String getUser()
+		{
+			return user;
+		}
+	}
+
+```
+
+```java
+```
