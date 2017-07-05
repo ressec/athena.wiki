@@ -206,4 +206,8 @@ In this example, we both handle and send messages using our message classes.
 	}
 ```
 
-The advantages of this mechanism is that we have separate message classes per protocol event but the drawback is: If the protocol we want to create is big, then we will have to create a lot of message classes.
+The advantages of this mechanism are that we have one message class per protocol event but the drawback is: If the protocol we want to create is big, then we will have to create a lot of message classes.
+
+## 1- Message protocol using enumerations
+
+This mechanism supposes that for we use only one message class for all events of the message protocol.
